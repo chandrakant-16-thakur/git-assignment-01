@@ -1,0 +1,5 @@
+1. Python
+2. Git
+3. GitHub
+4. Machine Learning
+5. Deep Learning
